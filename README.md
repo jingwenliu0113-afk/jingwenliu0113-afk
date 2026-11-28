@@ -11,14 +11,11 @@
 - [Agent Gym](https://github.com/jingwenliu0113-afk/agent-gym)：可重置、逐位元重播的 agent 測試環境，從失敗紀錄的每一步重跑估計 `P(success | checkpoint k)`，定位 agent 從哪一步開始救不回來。
 - [Incident Investigator](https://github.com/jingwenliu0113-afk/incident-investigator)：LLM agent 能不能從凍結的 OpenTelemetry 遙測快照找出故障源頭？判定規則事先登記，50 個測試案件中本機 9B agent 拿 0.58，沒有勝過統計 baseline 的 0.66，照實公開並分析原因。
 
+**團隊專題（五人協作）**
+- [冷氣不冷，然後呢？（企業 AI 維運案件協作平台）](https://github.com/jingwenliu0113-afk/rtu-maintenance-platform-public)：資展國際結訓專題，商用空調維運的地端 AI 平台。我擔任組長，帶 4 位組員、拆成 5 個模組；137 個跨模組契約測試與 2,500+ 測試在 CI 通過，並完成離線端到端驗收。
+
 **機器人與電腦視覺**
 - [巡檢機器人：主動感知](https://github.com/jingwenliu0113-afk/inspection-robot-active-perception)：在 ROS 2 Jazzy＋Gazebo Harmonic 的模擬中，機器人在有限的視角次數內判斷目標「有／沒有／無法確定」。評估標準事先寫定，正式測試集只跑一次。結果發現大部分的改善來自判定規則，而不是選視角的策略（只在模擬中驗證，沒有上實機）。
-
-**向量搜尋**
-- [Rust HNSW](https://github.com/jingwenliu0113-afk/rust-hnsw)：用 Rust 從零實作無外部依賴 HNSW 與 PyO3 綁定，依事先寫定的測試方式與 hnswlib、FAISS 比較，並研究 SQ8 量化。本實作比較慢，照實報告。
-
-**團隊專題**
-- 資展國際結訓專題「冷氣不冷，然後呢？」：商用空調維運的地端 AI 平台。我擔任組長，帶 4 位組員、拆成 5 個模組；137 個契約測試在 CI 通過，並完成跨模組端到端驗收。
 
 #### 聯絡
 
