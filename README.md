@@ -17,6 +17,9 @@
 **機器人與電腦視覺**
 - [巡檢機器人：主動感知](https://github.com/jingwenliu0113-afk/inspection-robot-active-perception)：在 ROS 2 Jazzy＋Gazebo Harmonic 的模擬中，機器人在有限的視角次數內判斷目標「有／沒有／無法確定」。評估標準事先寫定，正式測試集只跑一次。結果發現大部分的改善來自判定規則，而不是選視角的策略（只在模擬中驗證，沒有上實機）。
 
+**向量搜尋與系統底層實作**
+- [Rust HNSW](https://github.com/jingwenliu0113-afk/rust-hnsw)：以零外部相依的純安全 Rust 從零實作 HNSW 與 PyO3 綁定，透過統一批次介面與 hnswlib、FAISS 依事先登記的規則比較，並以反組譯與取樣剖析驗證 SQ8 量化的純量相依鏈延遲假設（H1）與排序損失分解（H2）皆成立。
+
 #### 聯絡
 
 LinkedIn：[linkedin.com/in/jingwen-liu-267892303](https://www.linkedin.com/in/jingwen-liu-267892303)
